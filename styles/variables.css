@@ -2,3 +2,39 @@
   Переменные для вашего проекта
   и их переопределение под различные устройства
 */
+:root {
+    --background-color: #000028;
+    --background-image: url("../images/cover-image-dark.png");
+    --h1-color: #DB00FF;
+    --title-shadow: 4px 4px 0 #FF0070;
+    --primary: #FF0070;
+    --hover-border: rgb(255 0 112/ 40%);
+    --decor-title: #000028;
+    --decor-bg: #FF0070;
+    --article-text-color: #F1B2CE;
+    --link-shadow: #FF0070;
+    --link-hover: #F1B2CE;
+    --link-focus: #F1B2CE;
+
+
+}
+@media (prefers-color-scheme: light) {
+    :root {
+        --background-color: #fff0f6;
+        --background-image: url("../images/cover-image-light.png");
+        --h1-color: #FFC2E6;
+        --title-shadow: 4px 4px 0 #FF8DCB;
+        --primary: #353430;
+        --hover-border: rgb(53 52 48/40%);
+        --decor-title: #353430;
+        --decor-bg: #FF8DCB;
+        --article-text-color: #353430;
+        --link-shadow: #FF8DCB;
+        --link-hover:  #353430;
+        --link-focus:  #353430;
+    }
+
+    .header__rec {
+        display: none;
+    }
+}

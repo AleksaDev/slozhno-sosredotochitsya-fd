@@ -1,0 +1,10 @@
+{
+  "name": "slozhno-sosredotochitsya",
+  "private": true,
+  "scripts": {
+    "start": "serve ."
+  },
+  "devDependencies": {
+    "serve": "^14.2.8"
+  }
+}

@@ -4,9 +4,23 @@
   переключая тему
 */
 
+
 :root.theme-light {
-  /* сохраните этот селектор в приведённом виде.
-    Так стили написанные ниже будут иметь больший вес,
-    чем стили в медиазапросе предпочтений пользователя
-  */
+    --background-image:  url("../images/cover-image-light.png");
+    --background-color: #fff0f6;
+    --h1-color: #FFC2E6;
+    --decor-bg: #FF8DCB;
+    --decor-title: #353430;
+    --primary: #353430;
+    --title-shadow: 4px 4px 0 #FF8DCB;
+    --hover-border: rgb(53 52 48/40%);
+    --article-text-color: #353430;
+    --link-shadow: #FF8DCB;
+    --link-hover: #353430;
+    --link-focus: #353430;
+
+
+    .header__rec {
+        display: none;
+    }
 }
