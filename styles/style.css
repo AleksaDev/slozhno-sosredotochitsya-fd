@@ -73,7 +73,7 @@
 .header__theme-menu-list {
     display: flex;
     flex-direction: column;
-    column-gap: 10px;
+    gap: 10px;
 }
 
 
@@ -295,6 +295,10 @@ button.header__theme-menu-button:hover {
         margin-top: 0;
     }
 
+    .header__theme-menu-list {
+        /*gap: 10px;*/
+    }
+
     .header-content {
         display: contents;
         margin: 0;
@@ -331,6 +335,7 @@ button.header__theme-menu-button:hover {
     .how-to-concentrate {
         display: grid;
         grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+        gap: 20px;
     }
 
     .in-images {
@@ -407,7 +412,7 @@ button.header__theme-menu-button:hover {
         display: inline-block;
     }
 
-    .main{
+    .main {
         width: 100%;
     }
     .hard-to-concentrate {
