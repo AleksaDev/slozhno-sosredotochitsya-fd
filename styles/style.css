@@ -9,10 +9,11 @@
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
-    font-family: IBM Plex Mono, sans-serif;
+    font-family: IBM Plex Mono, monospace;
     font-weight: 400;
     font-size: 18px;
-    padding: 10px;
+    padding: 0 10px;
+    overflow: auto;
 }
 
 .header {
@@ -25,7 +26,6 @@
 
 .header__theme-menu {
     align-self: flex-end;
-    width: 70px;
     margin-top: 65px;
 }
 
@@ -45,6 +45,8 @@
     margin-left: 8px;
     border-radius: 50%;
     background-color: #ff0070;
+    box-shadow: 0 0 4px 2px #FF0070;
+
 }
 
 .decorated-zone::before,
@@ -145,11 +147,10 @@ button.header__theme-menu-button:hover {
     padding-top: 30px;
     display: grid;
     gap: 50px;
-    background-color: var(--background-color);
 }
 
 .section-title {
-    font-family: IBM Plex Mono, sans-serif;
+    font-family: IBM Plex Mono, monospace;
     font-size: 18px;
     font-weight: bold;
     line-height: 23.4px;
@@ -157,9 +158,6 @@ button.header__theme-menu-button:hover {
     margin-bottom: 20px;
 }
 
-.hard-to-concentrate__title span:not(:last-child) {
-    white-space: nowrap;
-}
 
 .hard-to-concentrate__title span:last-child {
     display: block;
@@ -177,7 +175,7 @@ button.header__theme-menu-button:hover {
 }
 
 .title-decor {
-    font-family: IBM Plex Mono, sans-serif;
+    font-family: IBM Plex Mono, monospace;
     font-size: 18px;
     font-weight: bold;
     line-height: 23.4px;
@@ -215,7 +213,7 @@ button.header__theme-menu-button:hover {
 }
 
 .title-decor-regular {
-    font-family: IBM Plex Mono, sans-serif;
+    font-family: IBM Plex Mono, monospace;
     font-size: 18px;
     font-weight: 400;
     line-height: 23.4px;
@@ -237,7 +235,6 @@ button.header__theme-menu-button:hover {
 
 .footer {
     position: relative;
-    background-color: var(--background-color);
     height: 100vh;
     min-height: 668px;
     display: flex;
@@ -245,19 +242,14 @@ button.header__theme-menu-button:hover {
     justify-content: center;
 }
 
-.footer::before {
+.footer.decorated-zone::before {
     top: 10px;
-    right: 0;
-    border-top: 2px solid var(--primary);
-    border-right: 2px solid var(--primary);
-}
+    right: 10px;
+ }
 
-.footer::after {
-    position: absolute;
+.footer.decorated-zone::after {
     bottom: 10px;
     left: 0;
-    border-bottom: 2px solid var(--primary);
-    border-left: 2px solid var(--primary);
 }
 
 
@@ -295,10 +287,6 @@ button.header__theme-menu-button:hover {
         margin-top: 0;
     }
 
-    .header__theme-menu-list {
-        /*gap: 10px;*/
-    }
-
     .header-content {
         display: contents;
         margin: 0;
@@ -330,6 +318,7 @@ button.header__theme-menu-button:hover {
     .section-title span {
         display: block;
     }
+
 
     .hard-to-concentrate,
     .how-to-concentrate {
@@ -373,13 +362,21 @@ button.header__theme-menu-button:hover {
     .in-images__image:nth-of-type(5) {
         grid-column: span 2;
     }
+    .footer.decorated-zone::before {
+        top: 20px;
+        right: 20px;
+    }
+
+    .footer.decorated-zone::after {
+        bottom: 19px;
+        left: 19px;
+    }
 }
 
 
 @media (min-width: 1024px) {
 
     .header {
-        position: static;
         min-height: 768px;
         padding: 20px 0;
     }
@@ -408,15 +405,12 @@ button.header__theme-menu-button:hover {
         white-space: normal;
     }
 
-    .header-subtitle span:nth-child(3) {
-        display: inline-block;
-    }
-
     .main {
         width: 100%;
     }
+
     .hard-to-concentrate {
-        grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+        grid-template-columns: minmax(0, 1fr) minmax(0, 2.05fr);
     }
 
     .hard-to-concentrate__title span,
